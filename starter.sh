@@ -190,7 +190,7 @@ verify_github_token() {
     fi
 
     token=$(< "$TOKEN_FILE")
-    hash=$(echo "$token" | sha256sum | awk '{print $1}')
+    hash=$(printf %s "$token" | sha256sum | cut -d' ' -f1)
     hash_short=${hash:0:3}...${hash: -3}
 
     echo
