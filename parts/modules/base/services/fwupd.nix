@@ -1,4 +1,5 @@
-# fwupd: https://github.com/fwupd/fwupd
+# Сервис, позволяющий обновлять прошивки оборудования.
+# https://fwupd.org/lvfs/docs/users
 {
   flake.modules.nixos.base = {
 
