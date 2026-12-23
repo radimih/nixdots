@@ -15,6 +15,7 @@
     #   smartctl -a /dev/sda
     services.smartd = {
       enable = true;
+      extraOptions = [ "--quit=nodev0" ];
       notifications.systembus-notify.enable = true;
     };
   };
