@@ -7,6 +7,10 @@ let
   host = builtins.baseNameOf ./.;
 in
 {
+  flake.meta = {
+    isLaptop = true;
+  };
+
   flake.modules.nixos."host-${host}" =
     { pkgs, lib, ...}:
     {
