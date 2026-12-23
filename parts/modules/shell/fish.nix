@@ -38,10 +38,10 @@
             (plug "sponge")  # https://github.com/meaningful-ooo/sponge
           ];
         # FIXME: config.lib.stylix зависит от модуля desktop
-        shellInitLast = ''
-          # Сделать более ярким автодополнение (base02 --> base03)
-          set fish_color_autosuggestion ${config.lib.stylix.colors.base03}
-        '';
+        # shellInitLast = ''
+        #   # Сделать более ярким автодополнение (base02 --> base03)
+        #   set fish_color_autosuggestion ${config.lib.stylix.colors.base03}
+        # '';
     };
   };
 }
