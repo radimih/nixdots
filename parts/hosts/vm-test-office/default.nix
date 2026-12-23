@@ -28,30 +28,30 @@ in
         base
         boot-secure
         boot-visual-adi1090x
-        desktop
-        niri
+        # desktop
+        # niri
         service-display-manager-ly
         service-kanata
         user-radimir
-        vpn-it2g
-        yazi
+        # vpn-it2g
+        # yazi
       ];
 
       # --- настройки пользователей на уровне Home Manager на данном хосте
 
       home-manager.users.radimir.imports = with config.flake.modules.homeManager; [
         base
-        desktop
-        kitty
-        niri
-        noctalia
-        satty
+        # desktop
+        # kitty
+        # niri
+        # noctalia
+        # satty
         shell
-        yazi
+        # yazi
       ] ++ [
         {
           # home.file."hello-host.txt".text = "Привет, radimir! From the ${host} host. Double";
-          programs.noctalia.settings.idle.behavior.lock-and-suspend.enabled = lib.mkForce false;
+          # programs.noctalia.settings.idle.behavior.lock-and-suspend.enabled = lib.mkForce false;
         }
       ];
     };
