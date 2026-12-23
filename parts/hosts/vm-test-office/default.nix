@@ -28,7 +28,7 @@ in
         base
         boot-secure
         boot-visual-adi1090x
-        # desktop
+        desktop
         # niri
         service-display-manager-ly
         service-kanata
