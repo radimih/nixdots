@@ -1,5 +1,7 @@
 # Сервис TuneD для тонкой настройки системы через профили.
+# ---
 # https://tuned-project.org/
+# ---
 #   tuned-adm active
 #   tuned-adm list
 {
