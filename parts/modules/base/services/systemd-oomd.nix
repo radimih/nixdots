@@ -26,9 +26,12 @@
       };
     };
 
+    # https://www.man7.org/linux/man-pages/man5/user.service.5.html
+    # https://www.man7.org/linux/man-pages/man7/systemd.special.7.html
+
     # Защита активной пользовательской сессии
-    systemd.slices."user-1000" = {
-      description = "Desktop session for user";
+    systemd.slices."user-" = {
+      description = "Desktop session for any user";
       sliceConfig = {
         # Гарантированный минимум памяти — её не отберут другие юниты
         MemoryMin = "1G";
