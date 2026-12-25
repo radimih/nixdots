@@ -3,7 +3,7 @@
 #   tuned-adm list
 {
   flake.modules.nixos.base =
-    { config, lib, ...}:
+    { config, lib, pkgs, ...}:
     {
       # Для доступности утилиты powerprofilesctl
       environment.systemPackages = [
