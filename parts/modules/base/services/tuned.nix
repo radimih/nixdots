@@ -6,7 +6,9 @@
   flake.modules.nixos.base =
     { config, lib, pkgs, ...}:
     {
-      # Для доступности утилиты powerprofilesctl
+      # Сделать доступной утилиту powerprofilesctl. Именно с
+      # помощью неё многие GUI-приложения и плагины оболочек
+      # переключают профили PPD.
       environment.systemPackages = [
         pkgs.power-profiles-daemon
       ];
