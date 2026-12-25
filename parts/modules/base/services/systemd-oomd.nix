@@ -42,4 +42,5 @@
         ManagedOOMMemoryPressureLimit = "60%";
       };
     };
+  };
 }
