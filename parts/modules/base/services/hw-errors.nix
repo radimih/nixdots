@@ -15,6 +15,7 @@
     #   smartctl -a /dev/sda
     services.smartd = {
       enable = true;
+      # Не падать с ошибкой, когда нет SMART-устройств, а просто выйти с кодом 0
       extraOptions = [ "--quit=nodev0" ];
       notifications.systembus-notify.enable = true;
     };
