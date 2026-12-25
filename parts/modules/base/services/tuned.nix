@@ -5,12 +5,23 @@
   flake.modules.nixos.base =
     { config, lib, ...}:
     {
+      # Для доступности утилиты powerprofilesctl
+      environment.systemPackages = [
+        pkgs.power-profiles-daemon
+      ];
+
       services.tuned = {
         enable = true;
+        # Включить поддержку API power-profiles-daemon (PPD).
+        # Включается в том числе сервис UPower
         ppdSupport = true;
-        # Указываем, что PPD-профиль "balanced" должен соответствовать
-        # TuneD-профилю "desktop".
-        ppdSettings.profiles.balanced = "desktop";
+        # Сопоставление профилей PPD с профилями TuneD:
+        #   ppd-profile = "tuned-profile" (tuned-adm list)
+        ppdSettings.profiles = {
+          balanced = "desktop";
+          performance = "throughput-performance";
+          power-saver = "powersave";
+        };
       };
     };
 }
