@@ -27,7 +27,7 @@
     };
 
     # Защита активной пользовательской сессии
-    systemd.slices."user-" = {
+    systemd.slices."user-1000" = {
       description = "Desktop session for user";
       sliceConfig = {
         # Гарантированный минимум памяти — её не отберут другие юниты
