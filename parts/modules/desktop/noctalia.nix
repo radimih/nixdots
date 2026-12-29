@@ -137,14 +137,15 @@
             clipboard_history_max_entries = 50;
             polkit_agent = true;
             screenshot = {
+              annotate = true;
               confirm_region = true;
               copy_to_clipboard = false;
               # Необходимо указать существующий каталог, иначе создаётся каталог
               # по-умолчанию ~/Pictures даже при save_to_file = false
               directory = "${config.xdg.userDirs.download}";
-              pipe_command = "${lib.getExe pkgs.satty} --filename -";
-              pipe_to_command = true;
+              pipe_to_command = false;
               save_to_file = false;
+              skip_annotate_on_copy_save = true;
             };
           };
 
