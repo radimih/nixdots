@@ -129,6 +129,7 @@
           lockscreen = {
             blur_intensity = 0.30;
             tint_intensity = 0.30;
+            grace_period_seconds = 3;
           };
 
           osd = {
