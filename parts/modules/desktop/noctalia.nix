@@ -154,6 +154,9 @@
               save_to_file = false;
               skip_annotate_on_copy_save = true;
             };
+            window_switcher = {
+              style = "grid";
+            };
           };
 
           theme = {
