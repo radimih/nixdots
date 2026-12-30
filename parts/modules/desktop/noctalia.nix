@@ -136,6 +136,7 @@
             clipboard_confirm_clear_history = false;
             clipboard_history_max_entries = 50;
             font_family = "Iosevka NF Light";
+            font_family = "JetBrainsMono NFP Light";
             polkit_agent = true;
             screenshot = {
               annotate = true;
