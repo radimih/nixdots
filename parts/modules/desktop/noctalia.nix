@@ -131,6 +131,12 @@
             tint_intensity = 0.30;
           };
 
+          osd = {
+            kinds = {
+              keyboard_layout = false;
+            };
+          };
+
           shell = {
             animation.speed = 1.8;
             clipboard_confirm_clear_history = false;
