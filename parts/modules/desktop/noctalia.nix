@@ -80,7 +80,6 @@
                     "clock"
                     "clock_moscow"
                   ];
-                  enable = true;
                   accordion = false;
                   accordion_direction = "end";
                   border = "";
