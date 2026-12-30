@@ -13,6 +13,7 @@
 
         settings = {
           appLauncher = {
+            # Посмотреть параметр `launch_apps_custom_command`
             terminalCommand = "${lib.getExe pkgs.xdg-terminal-exec}";
           };
 
