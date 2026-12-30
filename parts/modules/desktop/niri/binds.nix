@@ -9,6 +9,11 @@
     {
       programs.niri.settings.binds = defaultKeyBinds // {
 
+        "Alt+Tab" = {
+          action.spawn = [ "noctalia" "msg" "window-switcher" "hold" ];
+          repeat = false;
+        };
+
         "Print" = {
           action.spawn = [ "noctalia" "msg" "screenshot-region" ];
           repeat = false;
